@@ -1,6 +1,7 @@
 ## Non-functional priorities
 
 * Maintainability
+* Documentation
 * Accessability
 
 ## Functional priorities
