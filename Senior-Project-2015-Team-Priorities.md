@@ -25,6 +25,6 @@
 
 <br/>
 _The following have not been started, but our team has worked out a high-level description of how we would implement them._
-- Develop a system for code challenges
-- Create a way for code snippets to be shared and distributed
-- Cross-compile development tools Valgrind and GDB 
+- Develop a system for code challenges [#164](https://github.com/cs-education/sysbuild/issues/164)
+- Create a way for code snippets to be shared and distributed [#165](https://github.com/cs-education/sysbuild/issues/165)
+- Cross-compile development tools Valgrind and GDB [#162](https://github.com/cs-education/sysbuild/issues/162)
