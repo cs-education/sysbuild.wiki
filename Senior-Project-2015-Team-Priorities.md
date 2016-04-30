@@ -18,8 +18,8 @@
 [systests](https://github.com/cmercur2/systests)
 
 *Unfinished Work*
-- Decrease boot time with Jor1k snapshot. Functional version at [jjang16/jor1k](https://github.com/jjang16/jor1k)
-- Automatically include needed C header files prior to compilation
+- Decrease boot time with Jor1k snapshot. Functional version at [jjang16/jor1k](https://github.com/jjang16/jor1k).
+- Automatically include needed C header files prior to compilation. Another Illinois student completed [prevosis/sysbuild](https://github.com/prevosis/sysbuild/tree/autoinclude)
 - Develop a system for code challenges
 - Create a way for code snippets to be shared and distributed
 - Cross-compile development tools Valgrind and GDB 
