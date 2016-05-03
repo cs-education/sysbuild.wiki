@@ -9,7 +9,7 @@ This is a summary of the planned new features for the project. Many of the small
 
 ## User Interface
 -	Redesign UI [#20](https://github.com/cs-education/sysbuild/issues/20)
--	Welcome splash page for home and playground [#78](https://github.com/cs-education/sysbuild/issues/78)
+-	Welcome splash page for home and VM [#78](https://github.com/cs-education/sysbuild/issues/78)
 -	Non-canvas based terminal for jor1k [#17](https://github.com/cs-education/sysbuild/issues/17)
 -	Accessibility support [#4](https://github.com/cs-education/sysbuild/issues/4)
 
